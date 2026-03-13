@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes slowFloat {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(15px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-slowFloat {
+  animation: slowFloat 12s ease-in-out infinite;
+}
+
+/* Era Fonts */
+
+.era-debut {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.era-fearless {
+  font-family: 'Playfair Display', serif;
+}
+
+.era-speak-now {
+  font-family: 'Dancing Script', cursive;
+}
+
+.era-red {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+.era-1989 {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.era-reputation {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+}
+
+.era-lover {
+  font-family: 'Dancing Script', cursive;
+}
+
+.era-folklore {
+  font-family: 'Libre Baskerville', serif;
+}
+
+.era-evermore {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.era-midnights {
+  font-family: 'Playfair Display', serif;
+}
+
+.era-ttpd {
+  font-family: 'Special Elite', cursive;
+}
+
+.era-tloasg {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+.snap-container {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100vh;
+}
+
+.snap-section {
+  scroll-snap-align: start;
+}
